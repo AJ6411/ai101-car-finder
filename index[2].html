@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car Finder</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="cars.js"></script><script defer src="logic.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><a href="index.html" class="logo">Car Finder</a><span>Student project</span></header>
+<main>
+  <section class="intro"><h1>Find a used car</h1><p>Explore sample cars by name and budget. Made for students looking for a first car.</p><p class="notice">Practice data only. These are fictional examples, not real cars for sale.</p></section>
+  <section class="filters" aria-label="Filter cars">
+    <div><label for="search">Search brand or model</label><input id="search" type="search" placeholder="Example: Honda"></div>
+    <div><label for="budget">Maximum price (USD)</label><input id="budget" type="number" min="0" step="500" placeholder="Example: 12000"></div>
+    <button id="clear" type="button">Clear filters</button>
+  </section>
+  <section class="compare" aria-label="Compare cars">
+    <div class="compare-head"><div><h2>Compare two cars</h2><p id="compare-count">Select up to two cars.</p></div><button id="clear-compare" type="button">Clear comparison</button></div>
+    <p id="compare-message" role="status"></p><div id="comparison"></div>
+  </section>
+  <div class="results-head"><h2>Cars</h2><p id="count" role="status"></p></div>
+  <section id="results" class="grid" aria-label="Car results"></section>
+</main>
+<footer>Car Finder · AI 101 · Abdullah Awaji</footer>
+</body>
+</html>
