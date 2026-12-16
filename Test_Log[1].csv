@@ -1,0 +1,17 @@
+Test,Expected,Actual,Result,Evidence
+All cars with empty filters,6,6,PASS,Actual_Test_Results.txt (Node test runner)
+Search ignores capital letters,"[""Honda Civic""]","[""Honda Civic""]",PASS,Actual_Test_Results.txt (Node test runner)
+"Price limit of $12,000","[""Honda Civic"", ""Ford Fusion"", ""Hyundai Elantra""]","[""Honda Civic"", ""Ford Fusion"", ""Hyundai Elantra""]",PASS,Actual_Test_Results.txt (Node test runner)
+Search and price together,"[""Dodge Charger""]","[""Dodge Charger""]",PASS,Actual_Test_Results.txt (Node test runner)
+No matching brand (edge case),0,0,PASS,Actual_Test_Results.txt (Node test runner)
+Invalid negative budget (edge case),0,0,PASS,Actual_Test_Results.txt (Node test runner)
+Add first comparison car,"[""a""]","[""a""]",PASS,Actual_Test_Results.txt (Node test runner)
+Add second comparison car,"[""a"", ""b""]","[""a"", ""b""]",PASS,Actual_Test_Results.txt (Node test runner)
+Reject third car (edge case),"[""a"", ""b""]","[""a"", ""b""]",PASS,Actual_Test_Results.txt (Node test runner)
+Third car gives clear warning,"""Choose up to two cars. Remove one first.""","""Choose up to two cars. Remove one first.""",PASS,Actual_Test_Results.txt (Node test runner)
+Remove selected car,"[""b""]","[""b""]",PASS,Actual_Test_Results.txt (Node test runner)
+Lookup comparison data,"[""Honda Civic"", ""Toyota Corolla""]","[""Honda Civic"", ""Toyota Corolla""]",PASS,Actual_Test_Results.txt (Node test runner)
+Open before screenshot,Search and filters; no comparison,Not performed in student browser,NOT RUN,Capture real screenshot after running
+Open after screenshot,Comparison panel with two selected cars,Not performed in student browser,NOT RUN,Capture real screenshot after running
+Mobile test,No horizontal page scrolling,Not performed in student browser,NOT RUN,Capture real screenshot after running
+Browser test page,12/12 pass,Not performed in student browser,NOT RUN,Capture real screenshot after running
