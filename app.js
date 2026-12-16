@@ -4,7 +4,7 @@
   let selected=[];
   function renderComparison(){
     const cars=CarFinder.getComparison(CARS,selected);
-    $("compare-count").textContent=cars.length+" of 2 cars selected";
+  $("compare-count").textContent = cars.length === 2 ? "2 of 2 cars selected. Remove one to change your comparison." : cars.length + " of 2 cars selected. Choose " + (2 - cars.length) + " more.";
     $("clear-compare").disabled=cars.length===0;
     $("comparison").replaceChildren();
     if(!cars.length)return;
